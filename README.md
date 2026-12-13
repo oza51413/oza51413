@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Building a home lab**
 
-- 🌱 I’m currently studying for Cisco's **Cisco Certified Network Associate** Certification
+- 🌱 I’m currently studying for Cisco's **Cisco Certified Network Associate(CCNA)** Certification
 
 - 🔭 I’m also working on **Packet Tracer labs**
 
