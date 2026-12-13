@@ -3,11 +3,19 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=oza51413&label=Profile%20views&color=0e75b6&style=flat" alt="oza51413" /> </p>
 
-- 🔭 I’m currently working on **Building a home lab**
+- 🔭 I’m currently developing a hands on home lab using **Cisco Catalyst 3560 switches** and **Cisco 1841 Routers** to practice
+    - Network Configuration
+    - VLANs    
+    - Routing    
+    - Troubleshooting    
 
-- 🌱 I’m currently studying for Cisco's **Cisco Certified Network Associate(CCNA)** Certification
+- 🌱 I’m currently studying for Cisco's **Cisco Certified Network Associate(CCNA)** Certification    
 
-- 🔭 I’m also working on **Packet Tracer labs**
+- 🔭 I’m also working on building and testing **Network Topology in Cisco Packet Tracer** to strengthen my knowledge of:
+    - Subnetting
+    - Routing Protocols
+    - Switching
+    - Network Fundamentals    
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
